@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "workloom.product/v1",
+  "productId": "workloom-eval-orca",
+  "role": "evaluation-platform",
+  "displayName": "丰臣秀吉数字员工评测与迭代平台 ORCA",
+  "description": "丰臣秀吉数字员工评测与迭代平台，简称秀吉系统",
+  "packageName": "@workloom/eval",
+  "repository": "geniusdapeng-collab/workloom-eval-orca",
+  "defaultBranch": "main",
+  "clientDelivery": {
+    "mode": "repo-owned",
+    "note": "独立产品前后端及私有执行节点随本仓版本发布，不自动变更基座或隔离仓。"
+  },
+  "release": {
+    "appId": "com.workloom.eval.orca",
+    "channel": "stable",
+    "artifactPrefix": "WorkLoom-Eval-ORCA"
+  },
+  "runtime": {
+    "node": ">=24",
+    "entry": "server/index.mjs",
+    "port": 4417,
+    "storage": "SQLite WAL"
+  },
+  "boundaries": {
+    "baseSync": "none",
+    "crossProductWrites": false,
+    "productionToolWrites": "approval-required"
+  },
+  "shortName": "秀吉系统 ORCA"
+}
